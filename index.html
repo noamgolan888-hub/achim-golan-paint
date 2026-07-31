@@ -26,7 +26,8 @@
     </a>
     <nav class="main-nav">
       <a href="#services">תחומי עיסוק</a>
-      <a href="#why">למה אנחנו</a>
+      <a href="#shower">חידוש מקלחונים</a>
+      <a href="#work">עבודות שלנו</a>
       <a href="#areas">אזורי שירות</a>
       <a href="#contact">צור קשר</a>
     </nav>
@@ -44,17 +45,8 @@
 
   <!-- HERO -->
   <section class="hero" id="hero">
-    <div class="hero-color-layer">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-      <div class="blob blob-4"></div>
-      <div class="blob blob-5"></div>
-      <div class="drip-line drip-line-1"></div>
-      <div class="drip-line drip-line-2"></div>
-      <div class="drip-line drip-line-3"></div>
-    </div>
-    <div class="hero-white-layer" id="heroWhite"></div>
+    <div class="hero-wall-layer"></div>
+    <div class="hero-paint-layer" id="heroPaint"></div>
     <div class="roller-wrap" id="rollerWrap">
       <svg class="roller" viewBox="0 0 120 220" aria-hidden="true">
         <rect x="52" y="0" width="16" height="70" rx="6" fill="#5b4636"/>
@@ -145,11 +137,79 @@
           <h3>חידוש וריענון קירות ותקרות</h3>
           <p>מתן מראה חדש ורענן לקירות ותקרות עייפים, בבחירת גוונים וגימורים לפי טעמכם.</p>
         </article>
+        <article class="card reveal">
+          <div class="card-icon" style="--c:#0f6e56">🚿</div>
+          <h3>חידוש מקלחונים</h3>
+          <p>ניקוי אבנית, החלפת גומיות, ידיות וצירים — מקלחון כמו חדש במחיר החל מ-599 ₪.</p>
+          <a href="#shower" class="card-link">לפרטים ומחיר ↓</a>
+        </article>
         <article class="card reveal cta-card">
           <h3>לא בטוחים מה מתאים לכם?</h3>
           <p>ספרו לנו על הפרויקט ונחזור עם הצעת מחיר מהירה וברורה.</p>
           <a class="btn btn-whatsapp" href="https://wa.me/972503090901?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A6%D7%91%D7%99%D7%A2%D7%94" target="_blank" rel="noopener">שלחו הודעה בוואטסאפ</a>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWER RENOVATION -->
+  <section class="shower section" id="shower">
+    <div class="container shower-inner">
+      <div class="shower-head reveal">
+        <span class="shower-badge">שירות מקצועי ואמין</span>
+        <h2 class="shower-title">חידוש מקלחון<br>כמו חדש</h2>
+        <p class="shower-sub">חוסכים אלפי שקלים לעומת מקלחון חדש</p>
+      </div>
+
+      <div class="ba-slider reveal" id="baSlider">
+        <img src="assets/shower/after.jpg" alt="מקלחון אחרי חידוש - נקי ומבריק" class="ba-img-full" draggable="false">
+        <div class="ba-before-wrap" id="baBeforeWrap">
+          <img id="baBeforeImg" src="assets/shower/before.jpg" alt="מקלחון לפני חידוש - עם אבנית וכתמים" class="ba-img-before" draggable="false">
+        </div>
+        <span class="ba-label ba-label-before">לפני</span>
+        <span class="ba-label ba-label-after">אחרי</span>
+        <div class="ba-handle" id="baHandle">
+          <span class="ba-handle-dot">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>
+          </span>
+        </div>
+      </div>
+      <p class="ba-hint reveal">גררו את החץ כדי לראות את ההבדל</p>
+
+      <ul class="shower-features reveal">
+        <li><span class="shower-check">✓</span>ניקוי יסודי והסרת אבנית</li>
+        <li><span class="shower-check">✓</span>החלפת גומיות איטום</li>
+        <li><span class="shower-check">✓</span>החלפת ידיות וצירים</li>
+        <li><span class="shower-check">✓</span>שירות מהיר ומקצועי</li>
+      </ul>
+
+      <div class="shower-price reveal">
+        <span>מחיר החל מ</span>
+        <span class="shower-price-value">599 ₪</span>
+      </div>
+
+      <a class="shower-cta reveal" href="https://wa.me/972503090901?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%97%D7%99%D7%93%D7%95%D7%A9%20%D7%9E%D7%A7%D7%9C%D7%97%D7%95%D7%9F" target="_blank" rel="noopener">
+        <span class="shower-cta-title">השאירו פרטים עכשיו!</span>
+        <span class="shower-cta-sub">חידוש מקלחונים מקצועי · שירות מהיר · תוצאה מובטחת</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- WORK VIDEOS -->
+  <section class="work-videos section alt-bg" id="work">
+    <div class="container">
+      <p class="section-tag center">מהשטח</p>
+      <h2 class="center">העבודות <span class="accent">שלנו</span> בווידאו</h2>
+      <p class="center lead-text areas-intro">קטעים קצרים מפרויקטים אמיתיים שביצענו — כך שתדעו בדיוק למה לצפות.</p>
+      <div class="video-grid">
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-01.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-02.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-03.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-04.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-05.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-06.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-07.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-08.mp4"></video>
       </div>
     </div>
   </section>
