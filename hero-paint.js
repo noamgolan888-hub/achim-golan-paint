@@ -225,13 +225,16 @@ function initHeroPaint(){
     roller.rotation.z = Math.sin(progress * 30) * 0.05;
   }
 
-  /* ---- scroll sync ---- */
+  /* ---- scroll sync: pin the hero in place while the wall gets painted ---- */
   let targetProgress = 0;
   ScrollTrigger.create({
     trigger: hero,
     start: 'top top',
-    end: 'bottom top',
-    scrub: true,
+    end: () => '+=' + Math.round(window.innerHeight * 1.6),
+    pin: true,
+    pinSpacing: true,
+    anticipatePin: 1,
+    scrub: 0.4,
     onUpdate(self){ targetProgress = self.progress; },
   });
 
