@@ -230,11 +230,11 @@ function initHeroPaint(){
   ScrollTrigger.create({
     trigger: hero,
     start: 'top top',
-    end: () => '+=' + Math.round(window.innerHeight * 1.6),
+    end: () => '+=' + Math.round(window.innerHeight * 3.2),
     pin: true,
     pinSpacing: true,
     anticipatePin: 1,
-    scrub: 0.4,
+    scrub: 0.6,
     onUpdate(self){ targetProgress = self.progress; },
   });
 
