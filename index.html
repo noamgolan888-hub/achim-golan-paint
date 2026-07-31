@@ -10,6 +10,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -45,6 +52,7 @@
 
   <!-- HERO -->
   <section class="hero" id="hero">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
     <div class="hero-wall-layer"></div>
     <div class="hero-paint-layer" id="heroPaint"></div>
     <div class="roller-wrap" id="rollerWrap">
@@ -92,16 +100,14 @@
           <span class="pill">💬 מחיר הוגן וברור</span>
         </div>
       </div>
-      <div class="reveal about-visual" aria-hidden="true">
-        <div class="swatch-card">
+      <div class="reveal about-visual">
+        <img src="assets/brand/team.jpg" alt="שני האחים גולן, צבעים מקצועיים" class="team-photo">
+        <div class="swatch-card swatch-card-mini">
           <div class="swatch s1"></div>
           <div class="swatch s2"></div>
           <div class="swatch s3"></div>
           <div class="swatch s4"></div>
-          <div class="swatch s5"></div>
-          <div class="swatch s6"></div>
         </div>
-        <div class="brush-mark"></div>
       </div>
     </div>
   </section>
@@ -201,6 +207,12 @@
       <p class="section-tag center">מהשטח</p>
       <h2 class="center">העבודות <span class="accent">שלנו</span> בווידאו</h2>
       <p class="center lead-text areas-intro">קטעים קצרים מפרויקטים אמיתיים שביצענו — כך שתדעו בדיוק למה לצפות.</p>
+      <div class="photo-grid">
+        <img class="reveal" src="assets/gallery/work-photo-01.jpg" alt="הכנת חדר לצביעה - הגנה על הרצפה">
+        <img class="reveal" src="assets/gallery/work-photo-02.jpg" alt="הכנת פינת חלונות לצביעה">
+        <img class="reveal" src="assets/gallery/work-photo-03.jpg" alt="הגנה על הריצוף לפני צביעה">
+        <img class="reveal" src="assets/gallery/work-photo-04.jpg" alt="ציוד צבע בשטח - גלילים ודלי צבע">
+      </div>
       <div class="video-grid">
         <video class="reveal" controls preload="metadata" src="assets/videos/work-01.mp4"></video>
         <video class="reveal" controls preload="metadata" src="assets/videos/work-02.mp4"></video>
@@ -210,6 +222,8 @@
         <video class="reveal" controls preload="metadata" src="assets/videos/work-06.mp4"></video>
         <video class="reveal" controls preload="metadata" src="assets/videos/work-07.mp4"></video>
         <video class="reveal" controls preload="metadata" src="assets/videos/work-08.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-09.mp4"></video>
+        <video class="reveal" controls preload="metadata" src="assets/videos/work-10.mp4"></video>
       </div>
     </div>
   </section>
@@ -329,5 +343,8 @@
 </a>
 
 <script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script type="module" src="hero-paint.js"></script>
 </body>
 </html>

@@ -24,6 +24,8 @@ const rollerWrap = document.getElementById('rollerWrap');
 const EDGE_JITTER = [0, 3.4, -2.6, 4.2, -3.5, 2.8, -4.1, 3.1, -1.8, 2.4, 0];
 
 function updateHeroPaint(scrollY){
+  /* CSS fallback only — skipped once the WebGL hero (hero-paint.js) takes over */
+  if (hero.classList.contains('webgl-active')) return;
   const heroHeight = hero.offsetHeight;
   const raw = scrollY / (heroHeight * 0.85);
   const progress = Math.max(0, Math.min(raw, 1));
